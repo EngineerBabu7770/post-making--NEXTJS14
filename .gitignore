@@ -1,0 +1,7 @@
+
+go-typescript-nextjs/node_modules
+./go-typescript-nextjs/node_modules
+
+.env
+.env.*
+!.env.sample
